@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/i10-tech/laravel-rust",
+    "name": "i10-laravel",
+    "description": "Mail transport and service provider that sends Laravel for Rust mailables through the i10 email API, with hosted templates and topics.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ]
+}

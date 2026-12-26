@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/byteminus/laravel-request-id",
+    "name": "laravel-request-id",
+    "description": "Tower middleware for Laravel for Rust that assigns each request a correlation ID and returns it in the X-Request-ID header.",
+    "status": "in-progress",
+    "capabilities": [
+        "tracing"
+    ]
+}

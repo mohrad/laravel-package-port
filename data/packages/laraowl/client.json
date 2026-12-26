@@ -1,0 +1,28 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laraowl/client",
+    "description": "Laraowl monitoring client for Laravel applications.",
+    "repository": "https://github.com/laraowl/client",
+    "first_party": false,
+    "capabilities": [
+        "application-monitoring",
+        "error-tracking",
+        "tracing"
+    ],
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/laraowl/laraowl-go",
+            "url": "https://github.com/laraowl/laraowl-go",
+            "official": true,
+            "notes": "LaraOwl's own SDK: traces requests, queries, cache, mail, commands, scheduled tasks, jobs, notifications, exceptions and logs through Laravel for Go's OpenTelemetry provider."
+        },
+        "rust": {
+            "status": "ported",
+            "name": "laraowl",
+            "url": "https://github.com/laraowl/laraowl-rust",
+            "official": true,
+            "notes": "LaraOwl's own SDK: traces requests, queries, cache, mail, commands, scheduled tasks, jobs, notifications, exceptions and logs through Laravel for Rust's OpenTelemetry provider."
+        }
+    }
+}

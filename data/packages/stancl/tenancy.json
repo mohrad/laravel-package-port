@@ -80,6 +80,12 @@
                     "name": "laravel-rust-tenants",
                     "url": "https://github.com/Eng-Abdelrahman-Mostafa/laravel-rust-tenants",
                     "relation": "similar"
+                },
+                {
+                    "name": "laravel-rust-tenancy-pro",
+                    "url": "https://github.com/rahee554/LaravelRustTenancyPro",
+                    "relation": "similar",
+                    "notes": "Database-per-tenant only, with per-tenant modules and migrations; beta."
                 }
             ]
         }

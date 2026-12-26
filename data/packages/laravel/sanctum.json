@@ -9,11 +9,17 @@
     ],
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/orhan17/laravel-sanctum-go",
-            "url": "https://github.com/orhan17/laravel-sanctum-go",
-            "notes": "Personal access tokens with abilities, expiration and pruning, using Laravel Sanctum's table and token format, and the session auth Laravel for Go already has for SPAs, also on API routes. Early release (v0.x).",
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Personal access tokens ship with Laravel for Go (since v0.6.0): hashed tokens with scopes, expiration, revocation and pruning, plus session authentication for SPAs on API routes. Docs: https://laravel.com/go/docs/api-authentication",
             "alternatives": [
+                {
+                    "name": "github.com/orhan17/laravel-sanctum-go",
+                    "url": "https://github.com/orhan17/laravel-sanctum-go",
+                    "relation": "port",
+                    "notes": "Personal access tokens with abilities, expiration and pruning, using Laravel Sanctum's table and token format, and the session auth Laravel for Go already has for SPAs, also on API routes. Early release (v0.x)."
+                },
                 {
                     "name": "laravel-go-apikeys",
                     "url": "https://github.com/kitze/laravel-go-apikeys"
@@ -30,10 +36,16 @@
             ]
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-sanctum",
-            "url": "https://github.com/rivervo/laravel-sanctum",
+            "status": "built-in",
+            "name": "laravel-rust",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "Personal access tokens ship with Laravel for Rust (since 0.6.0): hashed tokens with scopes, expiration, revocation and pruning, plus session authentication for SPAs on API routes. Docs: https://laravel.com/rust/docs/api-authentication",
             "alternatives": [
+                {
+                    "name": "laravel-sanctum",
+                    "url": "https://github.com/rivervo/laravel-sanctum",
+                    "relation": "port"
+                },
                 {
                     "name": "laravel-api-tokens",
                     "url": "https://github.com/sanlilab/laravel-rust-auth/tree/main/crates/laravel-api-tokens"
