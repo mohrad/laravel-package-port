@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/i10-tech/laravel-go",
+    "name": "github.com/i10-tech/laravel-go",
+    "description": "Mail transport that sends Laravel for Go mailables through the i10 email API.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ]
+}

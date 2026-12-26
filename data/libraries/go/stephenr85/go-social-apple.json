@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/stephenr85/go-social-apple",
+    "name": "github.com/stephenr85/go-social-apple",
+    "description": "Sign in with Apple for Laravel for Go's built-in social login, including the form POST callback, signed client secrets and ID token verification.",
+    "status": "ported",
+    "capabilities": [
+        "social-login"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "socialiteproviders/manager",
+            "notes": "Covers the Apple provider that SocialiteProviders adds to Socialite."
+        }
+    ]
+}

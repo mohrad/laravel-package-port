@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/cenk1cenk2/laravel-bullmq",
+    "name": "laravel-bullmq",
+    "description": "Laravel-style jobs for Laravel for Rust that run on BullMQ, with deduplication, cross-process limits and time-zone schedules, as its own job API rather than a queue driver.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues"
+    ]
+}

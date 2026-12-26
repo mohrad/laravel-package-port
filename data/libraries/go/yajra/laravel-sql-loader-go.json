@@ -1,0 +1,19 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/yajra/laravel-sql-loader-go",
+    "name": "go.yajrabox.com/sqlloader",
+    "description": "Load CSV files or in-memory rows into Oracle with SQL*Loader from Laravel for Go, by the author of yajra/laravel-sql-loader.",
+    "status": "ported",
+    "capabilities": [
+        "excel-import-export",
+        "database-drivers"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "yajra/laravel-oci8",
+            "notes": "Uses the Oracle connection from yajra's Laravel for Go port of laravel-oci8."
+        }
+    ]
+}
