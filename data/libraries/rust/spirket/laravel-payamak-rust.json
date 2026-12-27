@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/spirket/laravel-payamak/tree/main/rust",
+    "name": "laravel-payamak",
+    "description": "Iranian SMS through 16 providers such as Kavenegar and sms.ir, with failover, templates, voice login codes and a fake provider for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "sms"
+    ]
+}

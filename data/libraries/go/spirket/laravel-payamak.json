@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/spirket/laravel-payamak",
+    "name": "github.com/spirket/laravel-payamak",
+    "description": "Iranian SMS through 16 providers such as Kavenegar and sms.ir, with failover, templates, voice login codes and a fake provider for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "sms"
+    ]
+}

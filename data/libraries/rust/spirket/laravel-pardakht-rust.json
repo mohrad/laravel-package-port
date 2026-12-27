@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/spirket/laravel-pardakht/tree/main/rust",
+    "name": "laravel-pardakht",
+    "description": "Iranian payment gateways (Zarinpal, Saman, Zibal and more) and buy now, pay later through Digipay and TorobPay for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

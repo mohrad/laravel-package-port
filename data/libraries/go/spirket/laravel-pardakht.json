@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/spirket/laravel-pardakht",
+    "name": "github.com/spirket/laravel-pardakht",
+    "description": "Iranian payment gateways (Zarinpal, Saman, Zibal and more) and buy now, pay later through Digipay and TorobPay for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}
