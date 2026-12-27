@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/webmonks-technologies/laravel-exception-email-rust",
+    "name": "laravel-exception-email",
+    "description": "Throttled email alerts for server errors in Laravel for Rust, with the request, causes and stack trace.",
+    "status": "ported",
+    "capabilities": [
+        "error-tracking",
+        "email"
+    ]
+}

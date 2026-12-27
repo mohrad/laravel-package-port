@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/webmonks-technologies/laravel-document-numbers-rust",
+    "name": "laravel-document-numbers",
+    "description": "Unique sequential invoice and document numbers for Laravel for Rust, locked per counter so concurrent saves never collide.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing"
+    ]
+}

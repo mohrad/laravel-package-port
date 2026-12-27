@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/spirket/laravel-card-to-card",
+    "name": "github.com/spirket/laravel-card-to-card",
+    "description": "Card to card payments for Laravel for Go that confirm themselves from the bank's deposit SMS on the shop's own phone, as a laravel-pardakht gateway.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/spirket/laravel-pardakht"
+        }
+    ]
+}

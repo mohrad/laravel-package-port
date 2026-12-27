@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/webmonks-technologies/laravel-encrypted-api-logs-rust",
+    "name": "laravel-encrypted-api-logs",
+    "description": "Masked and encrypted logs of incoming and outgoing API calls for Laravel for Rust, with a viewer.",
+    "status": "ported",
+    "capabilities": [
+        "log-viewer",
+        "rest-apis"
+    ]
+}
