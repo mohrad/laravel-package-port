@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Laracrust/Transbank",
+    "name": "laracrust-transbank",
+    "description": "Transbank Webpay Plus and Oneclick Mall payments for Laravel for Rust, with a local Webpay emulator.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

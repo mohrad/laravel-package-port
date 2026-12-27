@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/webmonks-technologies/laravel-encrypted-api-logs-go",
+    "name": "github.com/webmonks-technologies/laravel-encrypted-api-logs-go",
+    "description": "Masked and encrypted logs of incoming and outgoing API calls for Laravel for Go, with a viewer.",
+    "status": "ported",
+    "capabilities": [
+        "log-viewer",
+        "rest-apis"
+    ]
+}

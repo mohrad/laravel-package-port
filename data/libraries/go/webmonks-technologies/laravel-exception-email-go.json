@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/webmonks-technologies/laravel-exception-email-go",
+    "name": "github.com/webmonks-technologies/laravel-exception-email-go",
+    "description": "Throttled email alerts for server errors in Laravel for Go, with the request, input and stack trace and without secrets.",
+    "status": "ported",
+    "capabilities": [
+        "error-tracking",
+        "email"
+    ]
+}

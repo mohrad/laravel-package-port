@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/webmonks-technologies/laravel-document-numbers-go",
+    "name": "github.com/webmonks-technologies/laravel-document-numbers-go",
+    "description": "Unique sequential invoice and document numbers for Laravel for Go, locked per counter so concurrent saves never collide.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing"
+    ]
+}

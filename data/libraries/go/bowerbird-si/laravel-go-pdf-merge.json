@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-pdf-merge",
+    "name": "github.com/bowerbird-si/laravel-go-pdf-merge",
+    "description": "Go port of setasign/fpdi and webklex/laravel-pdfmerger: import pages from existing PDFs as templates and merge PDFs, with a Laravel for Go adapter.",
+    "status": "in-progress",
+    "capabilities": [
+        "pdf-generation"
+    ]
+}
