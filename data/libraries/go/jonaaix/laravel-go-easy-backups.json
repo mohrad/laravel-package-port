@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jonaaix/laravel-go-easy-backups",
+    "name": "github.com/jonaaix/laravel-go-easy-backups",
+    "description": "Database and file backups for Laravel for Go with compression, AES-256 encryption, retention and restores, the Go counterpart of aaix/laravel-easy-backups.",
+    "status": "ported",
+    "capabilities": [
+        "backups"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-backup"
+        }
+    ]
+}

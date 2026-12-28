@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jonytonet/laravel-go-ptah",
+    "name": "github.com/jonytonet/laravel-go-ptah",
+    "description": "Admin panel and database-configured CRUD screens for Laravel for Go, a port of jonytonet/ptah with React or Vue pages.",
+    "status": "ported",
+    "capabilities": [
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "filament/filament"
+        }
+    ]
+}

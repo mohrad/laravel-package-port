@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/cape-ui/laravel-go",
+    "name": "github.com/cape-ui/laravel-go",
+    "description": "Laravel for Go backend for Cape UI: datagrid, global search and file manager endpoints, plus HTML mail building blocks.",
+    "status": "ported",
+    "capabilities": [
+        "ui-components",
+        "file-uploads"
+    ]
+}
