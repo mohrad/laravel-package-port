@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/masterfermin02/laravel-agi-rust",
+    "name": "laravel-agi-rust",
+    "description": "Asterisk telephony for Laravel for Rust: AGI handlers, a FastAGI server, an AMI client that fires Laravel events, and test fakes.",
+    "status": "ported",
+    "capabilities": [
+        "sms"
+    ]
+}

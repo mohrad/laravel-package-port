@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Laracrust/DTE",
+    "name": "laracrust-dte",
+    "description": "Electronic invoicing (DTE) with SII, the Chilean tax authority, for Laravel for Rust, ported from laragear/dte.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing"
+    ]
+}

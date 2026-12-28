@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/Quiet-Metrics/laravel-go-metrics",
+    "name": "github.com/Quiet-Metrics/laravel-go-metrics",
+    "description": "Laravel for Go bridge for Quiet Metrics: signed, cookieless server-side pageviews through middleware, plus custom events.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

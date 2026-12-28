@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Quiet-Metrics/laravel-rust-metrics",
+    "name": "quiet-metrics-laravel",
+    "description": "Laravel for Rust bridge for Quiet Metrics: signed, cookieless server-side pageviews through middleware, plus events from handlers and jobs.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

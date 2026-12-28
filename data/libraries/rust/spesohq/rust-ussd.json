@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/spesohq/rust-ussd",
+    "name": "rust-ussd",
+    "description": "USSD menu apps built from state structs, with session tracking and a Laravel for Rust integration, from the authors of speso/laravel-ussd.",
+    "status": "ported",
+    "capabilities": [
+        "sms"
+    ]
+}
