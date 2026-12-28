@@ -11,7 +11,14 @@
         "go": {
             "status": "ported",
             "name": "github.com/orhan17/laravel-log-viewer-go",
-            "url": "https://github.com/orhan17/laravel-log-viewer-go"
+            "url": "https://github.com/orhan17/laravel-log-viewer-go",
+            "alternatives": [
+                {
+                    "name": "github.com/jonaaix/laravel-go-log-viewer",
+                    "url": "https://github.com/jonaaix/laravel-go-log-viewer",
+                    "relation": "similar"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
