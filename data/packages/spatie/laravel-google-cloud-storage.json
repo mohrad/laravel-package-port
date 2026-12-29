@@ -12,7 +12,14 @@
             "status": "ported",
             "name": "github.com/reusserdesign/laravel-go-google-cloud-storage",
             "url": "https://github.com/reusserdesign/laravel-go-google-cloud-storage",
-            "notes": "A `gcs` disk on Google's Go client: streaming, visibility, public URLs and signed temporary download and upload URLs."
+            "notes": "A `gcs` disk on Google's Go client: streaming, visibility, public URLs and signed temporary download and upload URLs.",
+            "alternatives": [
+                {
+                    "name": "github.com/macellan/laravel-go-google-cloud-storage",
+                    "url": "https://github.com/macellan/laravel-go-google-cloud-storage",
+                    "relation": "similar"
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",
